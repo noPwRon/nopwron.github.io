@@ -16,9 +16,21 @@ Live site is GitHub Pages from main. Any work goes on a draft branch, e.g. `draf
 Full review: docs/website-review-2026-12-09.md (not in this branch; see review summary in this brief if needed)
 Draft hub page (unpublished, for review): touchdesigner/touchdesigner.html (in this branch)
 
+## Research applied Dec 9 — draft v2
+Research into how TouchDesigner artists display work (report page: How TouchDesigner Artists Display Their Work) changed the draft hub to v2. Apply v2 as the base, do not revert to v1.
+- Motion first: a Showreel section at the top, placeholder for a 34–60 s vertical cut, strongest 3 seconds first, no logo intro, music credited, honestly labelled screen recordings / rehearsals. No reel exists yet; leave the placeholder.
+- All five project cards now use the same Helios format: eyebrow / title / 1–2 sentences / Type · Date · Tool · Format strip.
+- Order changed: imageToPOP first, Hellportal second (most bookable), then Symmetric Chaos, Control panel, pixelCloud research.
+- Control panel card now treats the panel screenshot as the project itself, with a driving video.
+- pixelCloud card now uses the Okamirufu ORIGINS #01 model: one-paragraph network explanation, labelled Research.
+- New Appearances log (Foundation 560 2026–present; Hellportal projector test Oct 2026, Alix Goolden Hall, labelled test). Do not invent more gigs.
+- New Book Live Visuals block: "Got a show, a night or a launch in Victoria? Send the date, the venue, and a link to the music." Based in Victoria, BC, Victoria / Vancouver / PNW. No rates published.
+- Skipped, per research: interactive web demo, rates page, Patreon / Skool, ArtStation.
+- Instagram is the feed, the site is the home. That is strategy, not page content; do not add an Instagram feed to the page.
+
 ## Scope — do this, nothing else
 1. You are already on draft branch `draft/touchdesigner-dec2026`, created from main (274b124, Oct 11, 2026). Work on this branch only.
-2. `touchdesigner/touchdesigner.html` is already in this branch as a starting draft. Refine it in place, in the shared site template: tokens.css + base.css + page-discipline.css, stars.js, HUD bar, scanlines, same footer-nav pattern as engineering.html. No new CSS file unless the shared template cannot do it. No inline <style> block. No new JS unless needed.
+2. `touchdesigner/touchdesigner.html` is already in this branch as a v2 draft. Refine it in place, in the shared site template: tokens.css + base.css + page-discipline.css, stars.js, HUD bar, scanlines, same footer-nav pattern as engineering.html. No new CSS file unless the shared template cannot do it. No inline <style> block. No new JS unless needed.
 3. Home page index.html: replace the Forge card with a Live Visuals / TouchDesigner card in the same 4-card layout. Copy: "Live visuals and projection in TouchDesigner. Image-to-particle clouds, parametric chaos, fire projection." Link to ./touchdesigner/touchdesigner.html. Keep Engineering, Hospitality, Lab cards unchanged.
 4. Retire Forge: delete forge/forge.html. Remove Forge links from index.html, engineering/engineering.html footer, hospitality/hospitality.html footer, lab/lab.html footer. Leave assets/css/page-forge.css in place on the draft branch unless it is provably unused elsewhere; note it in the handoff if you remove it. Git history keeps the Forge page.
 5. Engineering page: under the Foundation 560 role (first timeline item), add one line linking to the new hub: "TouchDesigner work: ../touchdesigner/touchdesigner.html". No other Engineering changes. Do not touch the resume PDF.
