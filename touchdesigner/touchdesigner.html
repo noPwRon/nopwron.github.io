@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TOUCHDESIGNER — Jeremy Guido</title>
+  <meta name="description" content="Live visuals in TouchDesigner by Jeremy Guido: image-to-particle clouds, parametric chaos, fire projection, and the control panel pattern used on live shows." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/page-discipline.css" />
+</head>
+<body class="scanlines site-discipline discipline-engineering">
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <nav class="hud-bar discipline-hud" aria-label="Page header">
+    <div class="discipline-hud__left">
+      <a href="../index.html" class="hud-back">← BACK</a>
+      <span class="hud-title">TOUCHDESIGNER</span>
+    </div>
+    <div class="discipline-hud__right" aria-label="Quick stats">
+      <div class="hud-stat">
+        <span class="hud-stat-label">FIELD</span>
+        <span class="hud-stat-value">LIVE VISUALS</span>
+      </div>
+      <div class="hud-stat">
+        <span class="hud-stat-label">CONTEXT</span>
+        <span class="hud-stat-value">FOUNDATION 560</span>
+      </div>
+      <div class="hud-stat">
+        <span class="hud-stat-label">PROJECTS</span>
+        <span class="hud-stat-value">05</span>
+      </div>
+    </div>
+  </nav>
+
+  <main class="discipline-main">
+    <header class="section-header">
+      <h1 class="section-title">LIVE VISUALS<br /><span>TOUCHDESIGNER</span></h1>
+      <p class="section-sub">
+        Generative visuals and projection for live events. Images become particle
+        clouds, equations become moving points, fire becomes a portal. Built
+        from scripts, run from a control panel, projected full-frame.
+        Each project below states plainly what it is and what is still to do.
+        No render is shown that was not rendered.
+      </p>
+    </header>
+
+    <div class="divider-label">
+      <span>SELECTED WORK</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <!-- 1. imageToPOP -->
+    <section class="featured-project" aria-labelledby="td-imagetopop">
+      <div class="project-label">IMAGE TO PARTICLES — POP PARTICLE CLOUD</div>
+      <h2 class="project-name" id="td-imagetopop">imageToPOP</h2>
+      <div class="project-org">TouchDesigner / POPs / Python build script — Status: script built, .toe not yet built</div>
+      <p class="section-sub">
+        A source image becomes a cloud of particles, composited over an untouched
+        background plate. Only the subject becomes particles. Built from a
+        130-line Python script pasted into a Text DAT and run.
+        Sources so far: flower cutouts and 13 Hubble / Webb astronomy images.
+      </p>
+      <!-- VISUAL NEEDED: still or short loop of a flower / nebula as a particle cloud. Do not use a source photo as the render. -->
+      <div class="tech-tags" aria-label="Technology tags">
+        <span class="tag">TOUCHDESIGNER</span>
+        <span class="tag">POPS</span>
+        <span class="tag">PYTHON</span>
+        <span class="tag">TEXT DAT</span>
+        <span class="tag">IMAGE TO PARTICLES</span>
+      </div>
+    </section>
+
+    <div class="divider-label">
+      <span>MORE WORK</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <section class="timeline" aria-label="TouchDesigner projects">
+
+      <article class="timeline-item">
+        <div class="timeline-meta">
+          <span class="timeline-role">Symmetric Chaos + Lorenz</span>
+          <span class="timeline-date">NOV 2026 — SCRIPT BUILT</span>
+        </div>
+        <div class="timeline-org">PARAMETRIC POINTS — CHOP OUTPUTS, CONTROL PANEL INCLUDED</div>
+        <ul class="timeline-bullets">
+          <li>Recreates the symmetric chaos map from Field &amp; Golubitsky, plus the Lorenz system, as a moving point with a noisy trail</li>
+          <li>Coordinate switch: Cartesian, spherical, or cylindrical. Sliders with editable min / max ranges</li>
+          <li>Math verified offline against the complex form. Untested in a live TouchDesigner session</li>
+        </ul>
+        <!-- VISUAL NEEDED: screen recording of the point + trail, chaos vs Lorenz toggle. -->
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-meta">
+          <span class="timeline-role">Hellportal — fire portal</span>
+          <span class="timeline-date">OCT 2026 — FOOTAGE READY</span>
+        </div>
+        <div class="timeline-org">FULL-FRAME FIRE PROJECTION — PERFORMER EMERGES FROM HELL</div>
+        <ul class="timeline-bullets">
+          <li>Full-frame fire loop, 1920x1080, 44 seconds, composited on black so black projects as nothing</li>
+          <li>Circular portal mask handled in TouchDesigner. Built for a stage moment, tested for brightness at show light levels</li>
+        </ul>
+        <!-- VISUAL NEEDED: still from the projector test, or a short clip. Do not use the stock fire loop alone as the show image. -->
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-meta">
+          <span class="timeline-role">Control panel + output window</span>
+          <span class="timeline-date">NOV 2026 — METHOD</span>
+        </div>
+        <div class="timeline-org">LIVE SHOW PATTERN — HOW EVERY PROJECT ABOVE IS RUN</div>
+        <ul class="timeline-bullets">
+          <li>Two windows: control panel on the laptop, final image only on the projector, in Perform mode</li>
+          <li>One source of truth: all live state as custom parameters on one parent component</li>
+          <li>One action path: panel buttons and keyboard shortcuts call the same extension methods</li>
+          <li>Built from a Python builder script in a Text DAT, with warnings instead of crashes on missing parameters</li>
+        </ul>
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-meta">
+          <span class="timeline-role">pixelCloud + timeline visualisation</span>
+          <span class="timeline-date">SEP 2026 — RESEARCH</span>
+        </div>
+        <div class="timeline-org">VIDEO TO HEIGHT MAPS (MIDAS) / MOVIE-CLIP TIMELINE</div>
+        <ul class="timeline-bullets">
+          <li>Video converted to height maps with MiDaS depth estimation, for particle / displacement work</li>
+          <li>Movie-clip timeline visualisation in TouchDesigner. Both are research so far, no finished piece yet</li>
+        </ul>
+      </article>
+
+    </section>
+
+    <div class="divider-label">
+      <span>IN THE WORKS</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <section class="skills-grid" aria-label="In progress">
+      <div class="skill-cell">
+        <span class="skill-cell-label">INTERACTIVE TAROT</span>
+        <div class="skill-items">
+          <span class="skill-item">Particle card, brushed reveal</span>
+          <span class="skill-item">Molasses movement</span>
+          <span class="skill-item">Proposal stage</span>
+        </div>
+      </div>
+      <div class="skill-cell">
+        <span class="skill-cell-label">EXPERIENCE DUSK — FEB 2027</span>
+        <div class="skill-items">
+          <span class="skill-item">Office window lighting</span>
+          <span class="skill-item">LED strips, D30 tubes</span>
+          <span class="skill-item">Research stage</span>
+        </div>
+      </div>
+      <div class="skill-cell">
+        <span class="skill-cell-label">ROOTS</span>
+        <div class="skill-items">
+          <span class="skill-item">epiDraw — Fourier epicycles, Python</span>
+          <span class="skill-item">github.com/noPwRon/epiDraw</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider-label">
+      <span>EXPLORE</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <nav class="footer-nav" aria-label="Footer navigation">
+      <a href="../index.html" class="nav-btn">← MAIN</a>
+      <a href="../engineering/engineering.html" class="nav-btn">ENGINEERING →</a>
+      <a href="../hospitality/hospitality.html" class="nav-btn">HOSPITALITY →</a>
+      <a href="../lab/lab.html" class="nav-btn">THE LAB →</a>
+      <a href="mailto:jeremy.a.guido@gmail.com" class="nav-btn">EMAIL</a>
+      <a href="https://github.com/nopwron" target="_blank" rel="noopener noreferrer" class="nav-btn">GITHUB</a>
+    </nav>
+  </main>
+
+  <script src="../assets/js/stars.js"></script>
+</body>
+</html>
